@@ -1,0 +1,982 @@
+{
+  "metadata": {
+    "generatedAt": "2025-08-27T04:48:28.365Z",
+    "totalTestCases": 40,
+    "categories": [
+      "Account Management",
+      "Feature Usage",
+      "Technical Support",
+      "Navigation",
+      "Data Privacy"
+    ],
+    "difficultyDistribution": {
+      "Medium": 14,
+      "Easy": 21,
+      "Hard": 5
+    }
+  },
+  "testCases": [
+    {
+      "id": "test_001",
+      "category": "Account Management",
+      "question": "How do I create an account on TripsFurry?",
+      "expectedKeywords": [
+        "create",
+        "account",
+        "tripsfurry"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.364Z"
+    },
+    {
+      "id": "test_002",
+      "category": "Account Management",
+      "question": "How do I reset my password?",
+      "expectedKeywords": [
+        "reset",
+        "password"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_003",
+      "category": "Account Management",
+      "question": "How do I delete my account permanently?",
+      "expectedKeywords": [
+        "delete",
+        "account",
+        "permanently"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_004",
+      "category": "Account Management",
+      "question": "How do I update my profile information?",
+      "expectedKeywords": [
+        "update",
+        "profile",
+        "information"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_005",
+      "category": "Account Management",
+      "question": "How do I change my email address?",
+      "expectedKeywords": [
+        "change",
+        "email",
+        "address"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_006",
+      "category": "Account Management",
+      "question": "Can I link my social media accounts?",
+      "expectedKeywords": [
+        "link",
+        "social",
+        "media",
+        "accounts"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_007",
+      "category": "Account Management",
+      "question": "How do I verify my email address?",
+      "expectedKeywords": [
+        "verify",
+        "email",
+        "address"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_008",
+      "category": "Feature Usage",
+      "question": "How do I create a travel journal entry?",
+      "expectedKeywords": [
+        "create",
+        "travel",
+        "journal",
+        "entry"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_009",
+      "category": "Feature Usage",
+      "question": "How do I upload photos to my memory album?",
+      "expectedKeywords": [
+        "upload",
+        "photos",
+        "memory",
+        "album"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_010",
+      "category": "Feature Usage",
+      "question": "How do I add items to my bucket list?",
+      "expectedKeywords": [
+        "add",
+        "items",
+        "bucket",
+        "list"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_011",
+      "category": "Feature Usage",
+      "question": "How do I use the interactive map feature?",
+      "expectedKeywords": [
+        "use",
+        "interactive",
+        "map",
+        "feature"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_012",
+      "category": "Feature Usage",
+      "question": "How do I get personalized travel recommendations?",
+      "expectedKeywords": [
+        "get",
+        "personalized",
+        "travel",
+        "recommendations"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_013",
+      "category": "Feature Usage",
+      "question": "How do I share my journal with friends?",
+      "expectedKeywords": [
+        "share",
+        "journal",
+        "with",
+        "friends"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_014",
+      "category": "Feature Usage",
+      "question": "How do I create different album categories?",
+      "expectedKeywords": [
+        "create",
+        "different",
+        "album",
+        "categories"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_015",
+      "category": "Feature Usage",
+      "question": "How do I add locations to my travel map?",
+      "expectedKeywords": [
+        "add",
+        "locations",
+        "travel",
+        "map"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_016",
+      "category": "Feature Usage",
+      "question": "How do I organize my photos by trip?",
+      "expectedKeywords": [
+        "organize",
+        "photos",
+        "trip"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_017",
+      "category": "Technical Support",
+      "question": "The TripsFurry app is not loading, what should I do?",
+      "expectedKeywords": [
+        "tripsfurry",
+        "app",
+        "not",
+        "loading",
+        "should"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_018",
+      "category": "Technical Support",
+      "question": "Why are my photos not uploading to the album?",
+      "expectedKeywords": [
+        "photos",
+        "not",
+        "uploading",
+        "album"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_019",
+      "category": "Technical Support",
+      "question": "The map feature is not working properly",
+      "expectedKeywords": [
+        "map",
+        "feature",
+        "not",
+        "working",
+        "properly"
+      ],
+      "difficulty": "Hard",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_020",
+      "category": "Technical Support",
+      "question": "I'm experiencing slow performance on the app",
+      "expectedKeywords": [
+        "experiencing",
+        "slow",
+        "performance",
+        "app"
+      ],
+      "difficulty": "Hard",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_021",
+      "category": "Technical Support",
+      "question": "The app keeps crashing when I try to save",
+      "expectedKeywords": [
+        "app",
+        "keeps",
+        "crashing",
+        "when",
+        "try"
+      ],
+      "difficulty": "Hard",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_022",
+      "category": "Technical Support",
+      "question": "My journal entries are not saving properly",
+      "expectedKeywords": [
+        "journal",
+        "entries",
+        "not",
+        "saving",
+        "properly"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_023",
+      "category": "Technical Support",
+      "question": "The recommendation system is not working",
+      "expectedKeywords": [
+        "recommendation",
+        "system",
+        "not",
+        "working"
+      ],
+      "difficulty": "Hard",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_024",
+      "category": "Technical Support",
+      "question": "I can't log in with my credentials",
+      "expectedKeywords": [
+        "cant",
+        "log",
+        "with",
+        "credentials"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_025",
+      "category": "Navigation",
+      "question": "How do I navigate to my travel journal?",
+      "expectedKeywords": [
+        "navigate",
+        "travel",
+        "journal"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_026",
+      "category": "Navigation",
+      "question": "Where can I find my saved memory albums?",
+      "expectedKeywords": [
+        "find",
+        "saved",
+        "memory",
+        "albums"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_027",
+      "category": "Navigation",
+      "question": "How do I access the user settings?",
+      "expectedKeywords": [
+        "access",
+        "user",
+        "settings"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_028",
+      "category": "Navigation",
+      "question": "Where is the help and support section?",
+      "expectedKeywords": [
+        "help",
+        "and",
+        "support",
+        "section"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_029",
+      "category": "Navigation",
+      "question": "How do I return to the home dashboard?",
+      "expectedKeywords": [
+        "return",
+        "home",
+        "dashboard"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_030",
+      "category": "Navigation",
+      "question": "How do I switch between different features?",
+      "expectedKeywords": [
+        "switch",
+        "between",
+        "different",
+        "features"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_031",
+      "category": "Navigation",
+      "question": "Where can I view my bucket list?",
+      "expectedKeywords": [
+        "view",
+        "bucket",
+        "list"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_032",
+      "category": "Navigation",
+      "question": "How do I access the explore page?",
+      "expectedKeywords": [
+        "access",
+        "explore",
+        "page"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_033",
+      "category": "Data Privacy",
+      "question": "How is my personal data protected on TripsFurry?",
+      "expectedKeywords": [
+        "personal",
+        "data",
+        "protected",
+        "tripsfurry"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_034",
+      "category": "Data Privacy",
+      "question": "Can other users see my travel journal entries?",
+      "expectedKeywords": [
+        "other",
+        "users",
+        "see",
+        "travel",
+        "journal"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_035",
+      "category": "Data Privacy",
+      "question": "How do I export my travel data?",
+      "expectedKeywords": [
+        "export",
+        "travel",
+        "data"
+      ],
+      "difficulty": "Hard",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_036",
+      "category": "Data Privacy",
+      "question": "What personal information does TripsFurry collect?",
+      "expectedKeywords": [
+        "personal",
+        "information",
+        "does",
+        "tripsfurry",
+        "collect"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_037",
+      "category": "Data Privacy",
+      "question": "How do I make my profile private?",
+      "expectedKeywords": [
+        "make",
+        "profile",
+        "private"
+      ],
+      "difficulty": "Medium",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_038",
+      "category": "Data Privacy",
+      "question": "Can I control who sees my travel photos?",
+      "expectedKeywords": [
+        "control",
+        "who",
+        "sees",
+        "travel",
+        "photos"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_039",
+      "category": "Data Privacy",
+      "question": "How do I delete my travel history?",
+      "expectedKeywords": [
+        "delete",
+        "travel",
+        "history"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    },
+    {
+      "id": "test_040",
+      "category": "Data Privacy",
+      "question": "Is my location data stored securely?",
+      "expectedKeywords": [
+        "location",
+        "data",
+        "stored",
+        "securely"
+      ],
+      "difficulty": "Easy",
+      "createdAt": "2025-08-27T04:48:28.365Z"
+    }
+  ],
+  "results": [
+    {
+      "testId": "test_001",
+      "question": "How do I create an account on TripsFurry?",
+      "category": "Account Management",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_002",
+      "question": "How do I reset my password?",
+      "category": "Account Management",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_003",
+      "question": "How do I delete my account permanently?",
+      "category": "Account Management",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_004",
+      "question": "How do I update my profile information?",
+      "category": "Account Management",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_005",
+      "question": "How do I change my email address?",
+      "category": "Account Management",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_006",
+      "question": "Can I link my social media accounts?",
+      "category": "Account Management",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_007",
+      "question": "How do I verify my email address?",
+      "category": "Account Management",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_008",
+      "question": "How do I create a travel journal entry?",
+      "category": "Feature Usage",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_009",
+      "question": "How do I upload photos to my memory album?",
+      "category": "Feature Usage",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_010",
+      "question": "How do I add items to my bucket list?",
+      "category": "Feature Usage",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_011",
+      "question": "How do I use the interactive map feature?",
+      "category": "Feature Usage",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_012",
+      "question": "How do I get personalized travel recommendations?",
+      "category": "Feature Usage",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_013",
+      "question": "How do I share my journal with friends?",
+      "category": "Feature Usage",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_014",
+      "question": "How do I create different album categories?",
+      "category": "Feature Usage",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_015",
+      "question": "How do I add locations to my travel map?",
+      "category": "Feature Usage",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_016",
+      "question": "How do I organize my photos by trip?",
+      "category": "Feature Usage",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_017",
+      "question": "The TripsFurry app is not loading, what should I do?",
+      "category": "Technical Support",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_018",
+      "question": "Why are my photos not uploading to the album?",
+      "category": "Technical Support",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_019",
+      "question": "The map feature is not working properly",
+      "category": "Technical Support",
+      "difficulty": "Hard",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_020",
+      "question": "I'm experiencing slow performance on the app",
+      "category": "Technical Support",
+      "difficulty": "Hard",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_021",
+      "question": "The app keeps crashing when I try to save",
+      "category": "Technical Support",
+      "difficulty": "Hard",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_022",
+      "question": "My journal entries are not saving properly",
+      "category": "Technical Support",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_023",
+      "question": "The recommendation system is not working",
+      "category": "Technical Support",
+      "difficulty": "Hard",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_024",
+      "question": "I can't log in with my credentials",
+      "category": "Technical Support",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_025",
+      "question": "How do I navigate to my travel journal?",
+      "category": "Navigation",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_026",
+      "question": "Where can I find my saved memory albums?",
+      "category": "Navigation",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_027",
+      "question": "How do I access the user settings?",
+      "category": "Navigation",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_028",
+      "question": "Where is the help and support section?",
+      "category": "Navigation",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_029",
+      "question": "How do I return to the home dashboard?",
+      "category": "Navigation",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_030",
+      "question": "How do I switch between different features?",
+      "category": "Navigation",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_031",
+      "question": "Where can I view my bucket list?",
+      "category": "Navigation",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_032",
+      "question": "How do I access the explore page?",
+      "category": "Navigation",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_033",
+      "question": "How is my personal data protected on TripsFurry?",
+      "category": "Data Privacy",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_034",
+      "question": "Can other users see my travel journal entries?",
+      "category": "Data Privacy",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_035",
+      "question": "How do I export my travel data?",
+      "category": "Data Privacy",
+      "difficulty": "Hard",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_036",
+      "question": "What personal information does TripsFurry collect?",
+      "category": "Data Privacy",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_037",
+      "question": "How do I make my profile private?",
+      "category": "Data Privacy",
+      "difficulty": "Medium",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_038",
+      "question": "Can I control who sees my travel photos?",
+      "category": "Data Privacy",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_039",
+      "question": "How do I delete my travel history?",
+      "category": "Data Privacy",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    },
+    {
+      "testId": "test_040",
+      "question": "Is my location data stored securely?",
+      "category": "Data Privacy",
+      "difficulty": "Easy",
+      "responseReceived": null,
+      "accuracy": null,
+      "responseTime": null,
+      "notes": "",
+      "testedAt": null
+    }
+  ],
+  "summary": {
+    "totalTests": 40,
+    "completedTests": 0,
+    "accurateResponses": 0,
+    "inaccurateResponses": 0,
+    "partialResponses": 0,
+    "averageResponseTime": 0,
+    "accuracyRate": 0
+  }
+}

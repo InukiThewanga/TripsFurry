@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Cedarville+Cursive&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Cedarville+Cursive&family=Lobster&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Cedarville+Cursive&family=Lobster&family=Pacifico&display=swap');
+@import "tailwindcss";
+
+
+body{
+  font-family: 'Arimo', sans-serif;
+  
+}
+.font-cursive {
+  font-family: 'Cedarville Cursive', cursive;
+}
+
+.font-lobster
+{
+  font-family: 'Lobster', cursive;
+}
+
+.font-pacifico {
+  font-family: 'pacifico', cursive;
+}
+
+/* Distressed paper texture */
+/* Add this in your global CSS or Tailwind config for parchment texture */
+.bg-texture-parchment {
+  background-image: url('/path-to-your-parchment-texture.png');
+  background-repeat: repeat;
+  background-size: contain;
+}
+
+/* Animations for gentle sway and pulse (if not defined) */
+@keyframes sway {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(5deg); }
+}
+.animate-sway {
+  animation: sway 6s ease-in-out infinite;
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.7; }
+  50% { opacity: 1; }
+}
+.animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}
+
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-12px); }
+}
+.animate-bounce-slow {
+  animation: bounce-slow 3s ease-in-out infinite;
+}
+
+@keyframes spin-slow {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 20s linear infinite;
+}

@@ -1,0 +1,35 @@
+# Node modules
+node_modules/
+
+# Build output
+/dist/
+/build/
+
+# Environment variables
+.env
+
+# Firebase service account (never commit this!)
+serviceAccountKey.json
+
+# OS files
+.DS_Store
+
+# Logs
+*.log
+
+# Vite/React cache
+.vite
+
+# Misc
+*.swp
+*.swo
+
+# Ignore test results and coverage
+/coverage/
+
+# Ignore IDE settings
+.vscode/
+.idea/
+
+# Ignore local data
+*.local

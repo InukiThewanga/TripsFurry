@@ -1,0 +1,153 @@
+{
+  "instructions": "Fill in the 'responseReceived', 'accuracy', 'responseTime', and 'notes' fields for each test",
+  "accuracyOptions": [
+    "accurate",
+    "inaccurate",
+    "partial"
+  ],
+  "testResults": [
+    {
+      "testId": "test_001",
+      "question": "How do I create an account on TripsFurry?",
+      "category": "Account Management",
+      "expectedKeywords": [
+        "create",
+        "account",
+        "tripsfurry"
+      ],
+      "responseReceived": "",
+      "accuracy": null,
+      "responseTime": null,
+      "notes": ""
+    },
+    {
+      "testId": "test_002",
+      "question": "How do I reset my password?",
+      "category": "Account Management",
+      "expectedKeywords": [
+        "reset",
+        "password"
+      ],
+      "responseReceived": "",
+      "accuracy": null,
+      "responseTime": null,
+      "notes": ""
+    },
+    {
+      "testId": "test_003",
+      "question": "How do I delete my account permanently?",
+      "category": "Account Management",
+      "expectedKeywords": [
+        "delete",
+        "account",
+        "permanently"
+      ],
+      "responseReceived": "",
+      "accuracy": null,
+      "responseTime": null,
+      "notes": ""
+    },
+    {
+      "testId": "test_004",
+      "question": "How do I update my profile information?",
+      "category": "Account Management",
+      "expectedKeywords": [
+        "update",
+        "profile",
+        "information"
+      ],
+      "responseReceived": "",
+      "accuracy": null,
+      "responseTime": null,
+      "notes": ""
+    },
+    {
+      "testId": "test_005",
+      "question": "How do I change my email address?",
+      "category": "Account Management",
+      "expectedKeywords": [
+        "change",
+        "email",
+        "address"
+      ],
+      "responseReceived": "",
+      "accuracy": null,
+      "responseTime": null,
+      "notes": ""
+    },
+    {
+      "testId": "test_006",
+      "question": "Can I link my social media accounts?",
+      "category": "Account Management",
+      "expectedKeywords": [
+        "link",
+        "social",
+        "media",
+        "accounts"
+      ],
+      "responseReceived": "",
+      "accuracy": null,
+      "responseTime": null,
+      "notes": ""
+    },
+    {
+      "testId": "test_007",
+      "question": "How do I verify my email address?",
+      "category": "Account Management",
+      "expectedKeywords": [
+        "verify",
+        "email",
+        "address"
+      ],
+      "responseReceived": "",
+      "accuracy": null,
+      "responseTime": null,
+      "notes": ""
+    },
+    {
+      "testId": "test_008",
+      "question": "How do I create a travel journal entry?",
+      "category": "Feature Usage",
+      "expectedKeywords": [
+        "create",
+        "travel",
+        "journal",
+        "entry"
+      ],
+      "responseReceived": "",
+      "accuracy": null,
+      "responseTime": null,
+      "notes": ""
+    },
+    {
+      "testId": "test_009",
+      "question": "How do I upload photos to my memory album?",
+      "category": "Feature Usage",
+      "expectedKeywords": [
+        "upload",
+        "photos",
+        "memory",
+        "album"
+      ],
+      "responseReceived": "",
+      "accuracy": null,
+      "responseTime": null,
+      "notes": ""
+    },
+    {
+      "testId": "test_010",
+      "question": "How do I add items to my bucket list?",
+      "category": "Feature Usage",
+      "expectedKeywords": [
+        "add",
+        "items",
+        "bucket",
+        "list"
+      ],
+      "responseReceived": "",
+      "accuracy": null,
+      "responseTime": null,
+      "notes": ""
+    }
+  ]
+}

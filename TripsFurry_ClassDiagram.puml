@@ -1,0 +1,370 @@
+@startuml TripsFurry_ClassDiagram
+
+' Main Application Component
+class App {
+  +user: User
+  +userProfile: UserProfile
+  +userVisitedPlaces: Place[]
+  +isLoadingUser: boolean
+  +refreshUserProfile(): void
+  +render(): JSX.Element
+}
+
+' User Management
+class User {
+  +uid: string
+  +email: string
+  +displayName: string
+  +photoURL: string
+  +role: string
+  +isApproved: boolean
+  +vehicleInfo: VehicleInfo
+  +createdAt: Date
+}
+
+class UserProfile {
+  +uid: string
+  +email: string
+  +role: string
+  +firstName: string
+  +lastName: string
+  +profilePicture: string
+  +theme: string
+  +visitedPlaces: string[]
+  +interests: string[]
+  +phoneNumber: string
+  +whatsappNumber: string
+  +country: string
+  +city: string
+  +birthday: Date
+}
+
+class VehicleInfo {
+  +vehicleType: string
+  +licensePlate: string
+  +model: string
+  +year: number
+  +capacity: number
+  +features: string[]
+}
+
+' Authentication & Registration
+class Popup {
+  +activeTab: string
+  +currentStep: number
+  +selectedRole: string
+  +selectedInterests: string[]
+  +showPopup: boolean
+  +formData: FormData
+  +handleRegistration(): void
+  +handleLogin(): void
+  +handleGoogleAuth(): void
+  +nextStep(): void
+  +prevStep(): void
+}
+
+' Navigation
+class Navbar {
+  +user: User
+  +userProfile: UserProfile
+  +isLoggedIn: boolean
+  +handleLogout(): void
+  +navigateToProfile(): void
+  +renderRoleBasedMenu(): JSX.Element
+}
+
+' Dashboard Components
+class AdminPanel {
+  +pendingDrivers: User[]
+  +approvedDrivers: User[]
+  +user: User
+  +approveDriver(uid: string): void
+  +declineDriver(uid: string): void
+  +handleLogout(): void
+  +fetchDrivers(): void
+}
+
+class DriverDashboard {
+  +user: User
+  +userProfile: UserProfile
+  +vehicleInfo: VehicleInfo
+  +earnings: number
+  +trips: Trip[]
+  +updateVehicleInfo(): void
+  +viewTripHistory(): void
+  +handleLogout(): void
+}
+
+' Journal System
+class JournalPage {
+  +entries: JournalEntry[]
+  +filteredEntries: JournalEntry[]
+  +searchQuery: string
+  +selectedDesign: string
+  +designs: DesignTemplate[]
+  +currentPage: number
+  +user: User
+  +createEntry(): void
+  +editEntry(id: string): void
+  +deleteEntry(id: string): void
+  +searchEntries(): void
+  +filterByDesign(): void
+}
+
+class JournalEntry {
+  +id: string
+  +title: string
+  +content: string
+  +date: Date
+  +location: string
+  +designTemplate: string
+  +mediaFiles: MediaFile[]
+  +uid: string
+  +timestamp: Date
+  +mood: string
+  +weather: string
+  +companions: string[]
+}
+
+class FancyJournal {
+  +entry: JournalEntry
+  +design: DesignTemplate
+  +renderDesign(): JSX.Element
+  +formatContent(): string
+  +displayMedia(): JSX.Element
+}
+
+class DesignTemplate {
+  +id: string
+  +name: string
+  +style: CSSProperties
+  +layout: string
+  +colorScheme: string[]
+  +fonts: string[]
+}
+
+' Memory Album System
+class MemoryAlbum {
+  +albums: Album[]
+  +selectedAlbum: Album
+  +user: User
+  +createAlbum(): void
+  +selectAlbum(id: string): void
+  +viewJournalEntries(): void
+  +uploadMedia(): void
+}
+
+class Album {
+  +id: string
+  +name: string
+  +description: string
+  +coverImage: string
+  +journalEntries: JournalEntry[]
+  +mediaFiles: MediaFile[]
+  +createdAt: Date
+  +uid: string
+  +isPublic: boolean
+}
+
+class MediaFile {
+  +id: string
+  +fileName: string
+  +fileType: string
+  +fileSize: number
+  +url: string
+  +uploadedAt: Date
+  +tags: string[]
+  +albumId: string
+  +journalId: string
+}
+
+' Location & Map System
+class MapComponent {
+  +places: Place[]
+  +selectedPlace: Place
+  +userLocation: Coordinates
+  +markers: Marker[]
+  +loadPlaces(): void
+  +showPlaceDetails(place: Place): void
+  +addToVisited(place: Place): void
+}
+
+class Place {
+  +id: string
+  +name: string
+  +description: string
+  +location: Coordinates
+  +images: string[]
+  +category: string
+  +rating: number
+  +reviews: Review[]
+  +province: string
+  +district: string
+  +nearbyPlaces: Place[]
+}
+
+class Coordinates {
+  +lat: number
+  +lng: number
+}
+
+class Review {
+  +id: string
+  +userId: string
+  +rating: number
+  +comment: string
+  +date: Date
+  +helpful: number
+}
+
+' Additional Features
+class Chatbot {
+  +isVisible: boolean
+  +user: User
+  +conversationHistory: Message[]
+  +sendMessage(message: string): void
+  +toggleVisibility(): void
+}
+
+class Message {
+  +id: string
+  +content: string
+  +sender: string
+  +timestamp: Date
+  +type: string
+}
+
+class BucketList {
+  +items: BucketItem[]
+  +user: User
+  +addItem(item: BucketItem): void
+  +markCompleted(id: string): void
+  +removeItem(id: string): void
+}
+
+class BucketItem {
+  +id: string
+  +title: string
+  +description: string
+  +location: string
+  +priority: string
+  +completed: boolean
+  +targetDate: Date
+  +uid: string
+}
+
+class PersonalizationForm {
+  +selectedTone: string
+  +selectedActivities: string[]
+  +preferences: UserPreferences
+  +savePreferences(): void
+  +updateJournalSettings(): void
+}
+
+class UserPreferences {
+  +journalTone: string
+  +preferredActivities: string[]
+  +notificationSettings: NotificationSettings
+  +privacySettings: PrivacySettings
+}
+
+class NotificationSettings {
+  +emailNotifications: boolean
+  +pushNotifications: boolean
+  +journalReminders: boolean
+  +tripUpdates: boolean
+}
+
+class PrivacySettings {
+  +profileVisibility: string
+  +journalVisibility: string
+  +albumVisibility: string
+  +locationSharing: boolean
+}
+
+' Services
+class FirebaseService {
+  +auth: FirebaseAuth
+  +firestore: Firestore
+  +storage: FirebaseStorage
+  +authenticateUser(): Promise<User>
+  +saveUserData(): Promise<void>
+  +uploadFile(): Promise<string>
+}
+
+class FirestoreService {
+  +fetchPlaces(): Promise<Place[]>
+  +saveJournalEntry(): Promise<void>
+  +getUserProfile(): Promise<UserProfile>
+  +updateUserProfile(): Promise<void>
+}
+
+' Trip Management
+class Trip {
+  +id: string
+  +driverId: string
+  +customerId: string
+  +startLocation: Coordinates
+  +endLocation: Coordinates
+  +startTime: Date
+  +endTime: Date
+  +status: string
+  +fare: number
+  +distance: number
+  +rating: number
+}
+
+' Relationships
+App ||--|| User : manages
+App ||--|| UserProfile : loads
+App ||--o{ Place : tracks_visited
+
+User ||--|| UserProfile : has
+User ||--o| VehicleInfo : owns
+User ||--o{ JournalEntry : creates
+User ||--o{ Album : owns
+User ||--o{ Trip : participates
+
+Navbar ---> User : displays
+Navbar ---> UserProfile : shows
+
+AdminPanel ---> User : manages
+DriverDashboard ---> User : serves
+DriverDashboard ---> VehicleInfo : displays
+
+JournalPage ||--o{ JournalEntry : manages
+JournalEntry ||--|| DesignTemplate : uses
+JournalEntry ||--o{ MediaFile : contains
+FancyJournal ---> JournalEntry : renders
+FancyJournal ---> DesignTemplate : applies
+
+MemoryAlbum ||--o{ Album : manages
+Album ||--o{ JournalEntry : contains
+Album ||--o{ MediaFile : stores
+
+MapComponent ---> Place : displays
+Place ||--o{ Review : has
+Place ||--|| Coordinates : located_at
+
+Chatbot ---> User : serves
+Chatbot ||--o{ Message : contains
+
+BucketList ||--o{ BucketItem : contains
+BucketItem ---> Place : references
+
+PersonalizationForm ---> UserPreferences : configures
+UserProfile ||--|| UserPreferences : has
+UserPreferences ||--|| NotificationSettings : includes
+UserPreferences ||--|| PrivacySettings : includes
+
+FirebaseService ---> User : authenticates
+FirestoreService ---> Place : fetches
+FirestoreService ---> JournalEntry : stores
+FirestoreService ---> UserProfile : manages
+
+Trip ---> User : connects
+
+Popup ---> User : creates
+Popup ---> UserProfile : initializes
+
+@enduml
